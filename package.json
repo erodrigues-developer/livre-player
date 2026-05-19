@@ -1,0 +1,41 @@
+{
+  "name": "livre-player",
+  "version": "0.1.0",
+  "description": "Player IPTV multiplataforma com Electron",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electronmon .",
+    "build:linux": "electron-builder --linux --dir",
+    "build:win": "electron-builder --win --dir",
+    "build:mac": "electron-builder --mac --dir",
+    "build:all": "electron-builder --linux --win --mac --dir"
+  },
+  "keywords": [
+    "electron",
+    "iptv",
+    "xtream"
+  ],
+  "author": "",
+  "license": "MIT",
+  "build": {
+    "appId": "com.livre.player",
+    "productName": "Livre Player",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^31.0.2",
+    "electron-builder": "^24.13.3",
+    "electronmon": "^2.0.2"
+  },
+  "dependencies": {
+    "hls.js": "^1.5.17"
+  }
+}
